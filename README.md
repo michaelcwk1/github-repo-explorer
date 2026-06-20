@@ -71,25 +71,4 @@ src/
 ## Soal rate limit GitHub API
 
 Karena API call-nya nggak pakai token, batasnya ngikutin limit publik GitHub: sekitar 60 request/jam buat REST API umum dan 10 request/menit khusus endpoint search, per IP. Kalau pas testing tiba-tiba muncul pesan rate limit, itu beneran dari GitHub-nya, bukan bug — sudah ditangani supaya nggak crash, cuma nampilin pesan dan tombol coba lagi. Kalau mau limit yang lebih longgar, bisa pakai personal access token, tapi sengaja nggak aku pasang di sini karena nggak ada cara aman nyimpen token di kode frontend tanpa backend.
-
-## Deploy ke GitHub Pages
-
-Udah disiapin GitHub Actions workflow (`.github/workflows/deploy.yml`) yang otomatis build & deploy tiap kali push ke branch `main`. Tinggal:
-
-1. Push project ke GitHub
-2. Buka Settings → Pages di repo, set Source ke "GitHub Actions"
-3. Tunggu workflow-nya selesai jalan di tab Actions
-
-Satu hal yang perlu diingat: di `vite.config.ts` ada setting `base` yang nilainya harus persis sama dengan nama repo GitHub. Kalau kamu kasih nama repo beda dari `github-repositories-explorer`, ubah dulu nilai itu sebelum build/deploy, kalau enggak nanti asetnya nggak ke-load pas dibuka.
-
-Mau deploy manual tanpa Actions juga bisa, pakai `gh-pages` yang udah ada di devDependencies:
-```
-npm run deploy
-```
-
-## Yang masih bisa dikembangin lagi
-
-- Pakai personal access token biar limit request-nya lebih longgar
-- Infinite scroll buat list repo kalau jumlahnya sangat banyak
-- Dark mode
  
