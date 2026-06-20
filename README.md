@@ -6,7 +6,7 @@ Project ini dibuat buat tes rekrutmen IT Developer di Maspion. Intinya: cari use
 
 Ketik username di kolom pencarian, nanti muncul maksimal 5 user GitHub yang namanya mirip dengan yang diketik. Klik salah satu user, accordion-nya kebuka dan nampilin semua repo publik miliknya — judul, deskripsi, bahasa pemrograman, sama jumlah star. Nggak ada batas jumlah repo yang ditampilkan; semua di-load lewat pagination, jadi bukan cuma 30 repo pertama doang kalau usernya punya banyak repo.
 
-Demo: https://<username-kamu>.github.io/github-repositories-explorer/ (sesuaikan link-nya setelah deploy sendiri, lihat bagian Deploy di bawah)
+Demo: https://michaelcwk1.github.io/github-repo-explorer/ 
 
 ## Stack yang dipakai
 
