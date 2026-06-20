@@ -4,9 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  // IMPORTANT: this must match your GitHub repository name when deploying
-  // to GitHub Pages, e.g. https://<username>.github.io/<repo-name>/
-  // If you rename the repo, update this value too.
-  base: '/github-repositories-explorer/',
+   base: '/github-repo-explorer/',
   plugins: [react(), tailwindcss()],
 })
